@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, Cambria, serif;
+
+  --color-primary-brand: #b01c52;
+  --color-primary-brand-hover: #90113f;
+  --color-cream-bg: #fff8f7;
+  --color-dark-choco: #2e1413;
+  --color-choco-light: #584045;
+  --color-dusty-pink: #ffdad7;
+  --color-blush-light: #fff0ef;
+  --color-blush-container: #ffe9e7;
+  --color-blush-high: #ffe2df;
+  --color-gold-accent: #ffb1c1;
+  --color-outline-rose: #e0bec3;
+  --color-secondary-container-rose: #eadce1;
+  --color-secondary-rose-text: #6a6064;
+}
+
+body {
+  background-color: var(--color-cream-bg);
+  color: var(--color-dark-choco);
+  font-family: var(--font-sans);
+}
+
+/* Custom scrollbar utility */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #e0bec3;
+  border-radius: 10px;
+}
+
